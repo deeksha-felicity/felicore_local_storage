@@ -1,0 +1,20 @@
+name: felicore_local_storage
+description: FeliCore Local Storage — the FeliGrid "Local Storage" (Save) SDK extracted as a standalone, shippable Flutter package. Typed persistence with local-file, shared-prefs, hybrid and secure backends, plus the FeliCore module lifecycle.
+version: 0.1.0
+# publish_to: none   # uncomment to block accidental `pub publish`; remove to publish to a registry
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+  flutter: ">=3.19.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  path_provider: ^2.1.0          # JSON file backend location
+  shared_preferences: ^2.2.0     # SharedPrefs backend
+  flutter_secure_storage: ^9.0.0 # tamper-resistant (Secure) backend
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
